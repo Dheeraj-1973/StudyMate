@@ -34,3 +34,15 @@ An AI-powered study assistant.
 
 \- JavaScript
 
+## Project Goals
+
+
+
+\- Help students manage their study schedules.
+
+\- Track daily study progress.
+
+\- Generate AI-powered quizzes.
+
+\- Answer questions from uploaded study notes.
+
